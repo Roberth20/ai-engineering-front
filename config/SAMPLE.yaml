@@ -1,0 +1,6 @@
+# Environment variables are splited if categories to make them easier
+# to read.
+BACK:
+    BACKEND_URL: "back_url"
+ 
+        
